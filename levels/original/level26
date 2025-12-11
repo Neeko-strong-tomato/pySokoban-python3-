@@ -1,0 +1,20 @@
+# This is the level configuration for level 26 of the original sokoban game.
+# The level is represented as a grid of characters, where:
+# '#' represents walls,
+# ' ' represents empty spaces,
+# '$' represents boxes,
+# '.' represents target positions,
+# '@' represents the player,
+# '*' represents boxes on target positions.
+
+##########
+#        #
+#  $     #
+#        #
+#    @   #
+#        #
+#     $  #
+#        #
+#        #
+#        #
+##########

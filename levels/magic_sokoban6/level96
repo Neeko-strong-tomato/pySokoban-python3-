@@ -1,0 +1,53 @@
+# Level 96 of Magic Sokoban 6
+
+# This level is designed for the Sokoban game, where the player must push boxes to designated target locations.
+
+# The level layout is represented as follows:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target location
+# '@' - Player
+# '*' - Box on target
+
+# Level 96 layout
+level_96 = [
+    "#############################",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#        #                  #",
+    "#############################"
+]
+
+# Player starting position
+player_start_position = (1, 1)
+
+# Box positions
+box_positions = [(1, 2), (2, 2)]
+
+# Target positions
+target_positions = [(3, 3)]
+
+# Level metadata
+level_metadata = {
+    "level_number": 96,
+    "description": "A challenging level with multiple walls and boxes.",
+    "player_start": player_start_position,
+    "box_positions": box_positions,
+    "target_positions": target_positions
+}

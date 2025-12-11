@@ -1,0 +1,29 @@
+# This is the level configuration for level 24 in the small chessboards category of the Sokoban game.
+
+# The level layout is represented as a string, where:
+# '#' represents walls,
+# ' ' represents empty spaces,
+# '$' represents boxes,
+# '.' represents targets,
+# '@' represents the player.
+
+# Example layout for level 24:
+# #######
+# #     #
+# #  $  #
+# #     #
+# #  @  #
+# #######
+
+# The actual level layout can be adjusted as needed.
+
+level_24_layout = [
+    "#######",
+    "#     #",
+    "#  $  #",
+    "#     #",
+    "#  @  #",
+    "#######"
+]
+
+# The level can be loaded and parsed by the Level class in the game.

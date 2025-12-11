@@ -1,0 +1,25 @@
+# Level 5 of Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant of the game.
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+#### Level Layout ####
+# The following symbols are used in the level layout:
+# '#' - Wall
+# ' ' - Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Level 5 layout
+level5 = [
+    "######",
+    "#    #",
+    "# $  #",
+    "#  @ #",
+    "#    #",
+    "######"
+]
+
+# The level data can be loaded and parsed by the Level class in the game.

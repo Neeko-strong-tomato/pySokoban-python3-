@@ -1,0 +1,25 @@
+# Level 82 for Magic Sokoban 6
+
+# This file defines the layout for level 82 of the Magic Sokoban 6 variant.
+# The layout uses characters to represent walls, spaces, boxes, targets, and the player.
+
+# The following characters are used:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+
+# Example layout for level 82
+# The player starts at the '@' position and must move boxes ('$') onto the targets ('.').
+
+level_82_layout = [
+    "######",
+    "#    #",
+    "# $  #",
+    "#  @ #",
+    "#    #",
+    "######"
+]
+
+# The layout can be modified as needed to create the desired level design.

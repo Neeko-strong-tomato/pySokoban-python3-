@@ -1,0 +1,34 @@
+# Level 72 of Magic Sokoban 6
+
+# This level is designed for the Sokoban game, where the player must push boxes onto targets.
+
+# The level layout is represented as a grid of characters:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents target locations
+# '@' represents the player
+# '*' represents boxes on target locations
+
+# Example layout for level 72:
+# #######
+# #     #
+# #  $  #
+# #  @  #
+# #     #
+# #######
+
+# The actual level data for level 72
+level_data = [
+    "#######",
+    "#     #",
+    "#  $  #",
+    "#  @  #",
+    "#     #",
+    "#######"
+]
+
+# Save the level data to a file
+with open('level72', 'w') as level_file:
+    for line in level_data:
+        level_file.write(line + '\n')

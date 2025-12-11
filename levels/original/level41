@@ -1,0 +1,22 @@
+# Level 41 Configuration for Sokoban Game
+
+# This file defines the layout and configuration for level 41 of the Sokoban game.
+# The layout is represented as a string, where:
+# '#' represents walls,
+# ' ' represents empty spaces,
+# '$' represents boxes,
+# '.' represents target positions,
+# '@' represents the player.
+
+# Level layout for level 41
+level_41_layout = [
+    "######",
+    "#    #",
+    "# $  #",
+    "#  . #",
+    "#    #",
+    "######"
+]
+
+# The layout can be used in the Level class to initialize the level state.
+# This is a simple example and can be expanded with more complex configurations as needed.

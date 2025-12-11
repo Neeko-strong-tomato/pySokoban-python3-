@@ -1,0 +1,25 @@
+# Level 32 of Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant of the game.
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+# The following characters are used in the level design:
+# '#' - Wall
+# ' ' - Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Level layout for level 32
+level_32 = [
+    "######",
+    "#    #",
+    "# $  #",
+    "#  @ #",
+    "#    #",
+    "######"
+]
+
+# The level can be loaded and parsed by the Level class in the game.
+# Ensure that the Level class can interpret this layout correctly for gameplay.

@@ -1,0 +1,28 @@
+# Level 46 of Magic Sokoban 6
+
+# This level is designed for the Sokoban game, where the player must push boxes to designated target locations.
+
+# The level layout is represented as a grid, where:
+# '#' represents walls,
+# ' ' represents empty spaces,
+# '$' represents boxes,
+# '.' represents target locations,
+# '@' represents the player.
+
+# Level 46 layout
+# Example layout (modify as needed):
+# #######
+# #     #
+# #  $  #
+# #     #
+# #  @  #
+# #######
+
+#####
+#   #
+# $ #
+#   #
+# @ #
+#####
+
+# Note: Adjust the layout according to the specific design of level 46.

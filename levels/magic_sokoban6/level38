@@ -1,0 +1,25 @@
+# Level 38 of Magic Sokoban 6
+
+# This level is designed for the Sokoban game, where the player must push boxes to designated target locations.
+
+# The level layout is represented as a grid of characters:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents target locations
+# '@' represents the player's starting position
+
+# The following is the layout for level 38:
+
+##########
+#        #
+#  ####  #
+#  #  #  #
+#  #$ #  #
+#  #  #  #
+#  ####  #
+#        #
+#   @    #
+##########
+
+# The player starts at the position marked by '@' and must move the boxes ('$') onto the target locations ('.') while navigating around walls ('#').

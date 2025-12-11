@@ -1,0 +1,29 @@
+# Level 54 of Magic Sokoban 6
+
+# This level is designed for the Sokoban game, where the player must push boxes onto targets.
+
+# The level layout is represented as a grid of characters:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents target locations
+# '@' represents the player
+# '*' represents boxes on target locations
+
+# Example layout for level 54:
+# #######
+# #     #
+# #  $  #
+# #  @  #
+# #     #
+# #######
+
+# The actual level data can be defined below:
+
+#####
+#     #
+#  $  #
+#  @  #
+#     #
+#####
+

@@ -1,0 +1,26 @@
+# Level 56 of Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant of the game.
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+# The following characters are used in the level design:
+# '#' - Wall
+# ' ' - Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Level layout for level 56
+level_data = [
+    "#######################",
+    "#     #         #     #",
+    "#  $  #  @      #  $  #",
+    "#     #         #     #",
+    "#######################"
+]
+
+# Save the level data to a file
+with open("level56", "w") as level_file:
+    for line in level_data:
+        level_file.write(line + "\n")

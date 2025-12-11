@@ -1,0 +1,20 @@
+# Level 42 of the Original Levels
+
+# This is a sample Sokoban level layout for level 42.
+# The characters represent the following:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target position
+# '@' - Player
+# '*' - Box on target
+
+##########
+#        #
+#  ####  #
+#  #  #  #
+#  #$ #  #
+#  #  #  #
+#  ####  #
+#        #
+##########

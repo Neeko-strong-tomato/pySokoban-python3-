@@ -1,0 +1,19 @@
+# This is the level configuration for small chessboard level 22 in the Sokoban game.
+# The level is represented as a grid where:
+# '#' represents walls,
+# ' ' represents empty spaces,
+# '$' represents boxes,
+# '.' represents targets,
+# '@' represents the player.
+
+# Level 22 configuration
+level_data = [
+    "######",
+    "#    #",
+    "# $  #",
+    "#  . #",
+    "#    #",
+    "######"
+]
+
+# The level can be loaded and parsed by the Level class in the game.

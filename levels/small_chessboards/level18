@@ -1,0 +1,27 @@
+# This is the level configuration for small chessboard level 18 in the pySokoban game.
+
+# The level layout is represented as a string, where:
+# '#' represents walls,
+# ' ' represents empty spaces,
+# '$' represents boxes,
+# '.' represents targets,
+# '@' represents the player.
+
+# Example layout for level 18:
+# #######
+# #     #
+# #  $  #
+# #     #
+# #  @  #
+# #######
+
+# The actual level layout can be modified as needed.
+
+level_layout = """
+#######
+#     #
+#  $  #
+#     #
+#  @  #
+#######
+"""

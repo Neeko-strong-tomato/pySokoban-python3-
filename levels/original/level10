@@ -1,0 +1,22 @@
+#### Level 10 Configuration ####
+
+# This level is designed for the Sokoban game.
+# The player must push boxes onto targets to complete the level.
+
+# Level layout:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents target locations
+# '@' represents the player
+# '*' represents boxes on targets
+
+##########
+#        #
+#  ####  #
+#  #  #  #
+#  #$ #  #
+#  #  #  #
+#  ####  #
+#        #
+##########

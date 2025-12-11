@@ -1,0 +1,26 @@
+# Level 1 of Magic Sokoban 6
+
+# This level is represented as a grid where:
+# '#' represents walls,
+# ' ' represents empty spaces,
+# '$' represents boxes,
+# '.' represents target positions,
+# '@' represents the player.
+
+# Example layout for level 1:
+# #######
+# #     #
+# #  $  #
+# #  @  #
+# #     #
+# #######
+
+#####
+#   #
+# $ #
+# @ #
+#   #
+#####
+
+# The above is a simple representation of the level layout.
+# You can modify the layout as needed for your game design.

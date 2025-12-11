@@ -1,0 +1,41 @@
+# Level 63 for Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant. 
+# The layout consists of walls, targets, boxes, and the player.
+
+#### Level Layout ####
+# The following symbols are used:
+# '#' - Wall
+# ' ' - Empty Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Example layout for level 63
+# The player starts at the '@' position and must move boxes ('$') onto the targets ('.').
+
+##########
+#        #
+#  ####  #
+#  #  #  #
+#  #$ #  #
+#  #  #  #
+#  #  #  #
+#  ####  #
+#        #
+##########
+
+# The actual level data can be represented as follows:
+# Each line corresponds to a row in the level layout.
+
+##########
+#        #
+#  ####  #
+#  #  #  #
+#  #$ #  #
+#  #  #  #
+#  #  #  #
+#  ####  #
+#        #
+##########

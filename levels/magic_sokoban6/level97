@@ -1,0 +1,25 @@
+# Level 97 for Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant of the game.
+# The layout is represented using specific characters:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target position
+# '@' - Player
+# '*' - Box on target
+
+# Level layout for level 97
+level_data = [
+    "####################",
+    "#                  #",
+    "#   $              #",
+    "#                  #",
+    "#        @         #",
+    "#                  #",
+    "#   $              #",
+    "#                  #",
+    "####################"
+]
+
+# The level data can be used by the Level class to initialize the game state for this level.

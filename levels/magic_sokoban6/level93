@@ -1,0 +1,24 @@
+# Level 93 for Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant of the game.
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+# The following characters are used:
+# '#' - Wall
+# ' ' - Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Level layout for level 93
+level_data = [
+    "#######################",
+    "#     #         #     #",
+    "#  $  #  @      #  $  #",
+    "#     #         #     #",
+    "#######################"
+]
+
+# The level data can be processed by the Level class to create the game state.
+# This level is designed to challenge the player with strategic box movements.

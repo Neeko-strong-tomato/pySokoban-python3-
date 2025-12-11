@@ -1,0 +1,30 @@
+# Level 101 for Magic Sokoban 6
+
+# This level file defines the layout for level 101 of the Magic Sokoban 6 variant.
+# The characters represent different elements in the game:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target position
+# '@' - Player
+# '*' - Box on target
+
+##########
+# Level 101
+##########
+
+# Example layout for level 101
+# You can modify the layout as needed for your specific level design.
+
+level_101 = [
+    "####################",
+    "#                  #",
+    "#   $              #",
+    "#                  #",
+    "#        @         #",
+    "#                  #",
+    "#                  #",
+    "####################"
+]
+
+# The level can be loaded and parsed by the Level class in the game.

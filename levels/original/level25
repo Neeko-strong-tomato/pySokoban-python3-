@@ -1,0 +1,23 @@
+# This is the level configuration for level 25 of the original Sokoban game.
+# The format typically includes walls, spaces, boxes, targets, and the player.
+# Here is an example layout for level 25:
+
+##########
+#        #
+#  ####  #
+#  #  #  #
+#  #$ #  #
+#  #  #  #
+#  ####  #
+#        #
+#   @    #
+##########
+
+# In this layout:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents targets
+# '@' represents the player
+
+# You can modify the layout as needed for your specific level design.

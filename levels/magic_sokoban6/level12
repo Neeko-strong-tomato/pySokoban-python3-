@@ -1,0 +1,38 @@
+# Level 12 for Magic Sokoban 6
+
+# This level file defines the layout for level 12 of the Magic Sokoban 6 variant.
+# The characters represent different elements in the game:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on target
+
+##########
+# Level 12
+##########
+
+##########
+# Layout
+##########
+# The following is a sample layout for level 12. You can modify it as needed.
+# Example layout:
+# #######
+# #     #
+# #  $  #
+# #  @  #
+# #     #
+# #######
+
+# The actual level layout can be defined here as a string or list of strings.
+level_layout = [
+    "#######",
+    "#     #",
+    "#  $  #",
+    "#  @  #",
+    "#     #",
+    "#######"
+]
+
+# You can add any additional metadata or comments about the level below.

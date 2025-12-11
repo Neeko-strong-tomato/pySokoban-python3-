@@ -1,0 +1,33 @@
+# Level 36 of Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant of the game.
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+# The following characters are used in the level design:
+# '#' - Wall
+# ' ' - Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Level layout for level 36
+level_36 = [
+    "#######################",
+    "#     #         #     #",
+    "#  $  #  @      #  $  #",
+    "#     #         #     #",
+    "#######################"
+]
+
+# Function to get the level layout
+def get_level_36():
+    return level_36
+
+# Function to display the level (for testing purposes)
+def display_level(level):
+    for row in level:
+        print(row)
+
+# Uncomment the following line to display the level when this file is run
+# display_level(get_level_36())

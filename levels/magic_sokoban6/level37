@@ -1,0 +1,30 @@
+# Level 37 of Magic Sokoban 6
+
+# This level is designed for the Sokoban game, where the player must push boxes onto targets.
+
+# The level layout is represented as a grid of characters:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents target locations
+# '@' represents the player
+# '*' represents boxes on target locations
+
+# Example layout for level 37:
+# #######
+# #     #
+# #  $  #
+# #     #
+# #  @  #
+# #######
+
+# The actual level data can be represented as follows:
+
+#####
+#   #
+# $ #
+#   #
+# @ #
+#####
+
+# The player must navigate the level to push the box onto the target.

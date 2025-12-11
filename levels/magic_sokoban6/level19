@@ -1,0 +1,25 @@
+# Level 19 for Magic Sokoban 6
+
+# This is a sample level layout for level 19 of the Magic Sokoban 6 variant.
+# The layout uses the following symbols:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on target
+
+##########
+#        #
+#  ####  #
+#  #  #  #
+#  #$ #  #
+#  #  #  #
+#  #  #  #
+#  #  #  #
+#  ####  #
+#        #
+##########
+
+# The player starts at the position marked with '@' and needs to push the boxes ('$') onto the targets ('.').
+# The goal is to move all boxes onto the targets while navigating through the walls ('#').

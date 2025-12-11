@@ -1,0 +1,22 @@
+##########
+# Level 40
+##########
+
+# This is a sample level layout for Sokoban.
+# The player is represented by '@', walls by '#', boxes by '$', targets by '.', and boxes on targets by '*'.
+
+##########
+# Level Layout
+##########
+##########
+#        #
+#   $    #
+#        #
+#   @    #
+#        #
+#   $    #
+#        #
+#        #
+#   .    #
+#        #
+##########

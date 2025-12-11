@@ -1,0 +1,30 @@
+# Level 27
+
+# This is a level file for the Sokoban game, representing the layout of the level.
+# The characters used in this file represent different elements in the game:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on target
+
+##################
+# Level Layout   #
+##################
+# Example layout for level 27
+# You can modify this layout as needed for your specific level design.
+
+##########
+# Level 27
+##########
+# #######
+# #     #
+# #  $  #
+# #     #
+# #  @  #
+# #######
+# 
+
+# The above layout is just an example. You can replace it with the actual level design.
+# Make sure to follow the character conventions for the Sokoban game.

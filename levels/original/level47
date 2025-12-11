@@ -1,0 +1,23 @@
+# Level 47
+
+# This is a level file for the Sokoban game. The format typically consists of characters representing walls, spaces, boxes, targets, and the player.
+
+#### Level Layout ####
+# Each character represents:
+# '#' - Wall
+# ' ' - Empty Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Example level layout for level 47
+#######################
+#                     #
+#      #######      $ #
+#      #     #      . #
+#      #  $  #      # #
+#      #     #      # #
+#      #######      @ #
+#                     #
+#######################

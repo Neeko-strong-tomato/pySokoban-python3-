@@ -1,0 +1,28 @@
+# Level 77 of Magic Sokoban 6
+
+# This level is designed for the Sokoban game, where the player must push boxes to designated target locations.
+
+# The level layout is represented as a grid of characters:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents target locations
+# '@' represents the player
+# '*' represents boxes on target locations
+
+# Example layout for level 77:
+# #######
+# #     #
+# #  $  #
+# #     #
+# #  @  #
+# #######
+
+#####
+#   #
+# $ #
+#   #
+# @ #
+#####
+
+# The player must navigate the level to push the box to the target location.

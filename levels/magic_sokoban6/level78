@@ -1,0 +1,28 @@
+# Level 78 of Magic Sokoban 6
+
+# This file defines the layout of level 78 in the Magic Sokoban 6 variant.
+# The characters used in the level design are as follows:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on target
+
+##########
+# Level 78
+##########
+
+# Example layout for level 78
+# You can modify the layout as needed for your specific level design.
+
+level_78 = [
+    "######",
+    "#    #",
+    "# $  #",
+    "#  @ #",
+    "#    #",
+    "######"
+]
+
+# The level can be loaded and used in the game through the Level class.

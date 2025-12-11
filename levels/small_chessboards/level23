@@ -1,0 +1,34 @@
+# Level 23 for Small Chessboards
+
+# This level is designed for the small chessboard variant of the Sokoban game.
+# The layout consists of walls, spaces, boxes, and targets.
+
+# The following characters are used in the level design:
+# '#' - Wall
+# ' ' - Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Level layout for level 23
+level_23_layout = [
+    "######",
+    "#    #",
+    "# $  #",
+    "#  @ #",
+    "#    #",
+    "######"
+]
+
+# Function to get the level layout
+def get_level_23():
+    return level_23_layout
+
+# Function to display the level (for testing purposes)
+def display_level(level):
+    for row in level:
+        print(row)
+
+# Uncomment the following line to display the level when this file is run directly
+# display_level(get_level_23())

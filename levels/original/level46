@@ -1,0 +1,27 @@
+# Level 46
+
+# This is a Sokoban level file. The format typically consists of characters representing walls, spaces, boxes, targets, and the player.
+
+#### Level Layout ####
+######################
+#     #     #      #
+#     #     #      #
+#     #     #      #
+#     #     #      #
+#     #     #      #
+#     #     #      #
+#     #     #      #
+#     #     #      #
+#     #     #      #
+#     #     #      #
+#     #     #      #
+#     #     #      #
+#     #     #      #
+#     #     #      #
+#     #     #      #
+######################
+# Player Start Position: (1, 1)
+# Target Positions: (3, 3), (5, 5)
+# Box Positions: (2, 2), (4, 4)
+
+# The level layout can be modified as needed to create different challenges for the player.

@@ -1,0 +1,19 @@
+# This is the level data for level 39 of the original levels in the Sokoban game.
+# The format typically consists of characters representing walls, spaces, boxes, targets, and the player.
+
+##########
+#        #
+#  ####  #
+#  #  #  #
+#  #$ #  #
+#  #  #  #
+#  ####  #
+#        #
+##########
+
+# In this representation:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents targets
+# '@' represents the player (not included in this level layout)

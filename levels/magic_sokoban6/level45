@@ -1,0 +1,28 @@
+# Level 45 of Magic Sokoban 6
+
+# This level is designed for the Sokoban game, where the player must push boxes onto targets.
+
+# The level layout is represented as a grid of characters:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on target
+
+# Example layout for level 45:
+# #######
+# #     #
+# #  $  #
+# #  .  #
+# #     #
+# #######
+
+#####
+#   #
+# $ #
+# . #
+#   #
+#####
+
+# The player starts at the position marked by '@' and must push the box '$' onto the target '.' to complete the level.

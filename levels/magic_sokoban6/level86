@@ -1,0 +1,38 @@
+# Level 86 for Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant. 
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+# The following characters are used:
+# '#' - Wall
+# ' ' - Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Level layout for level 86
+level_86 = [
+    "#############################",
+    "#         #           #     #",
+    "#   $     #     $     #     #",
+    "#         #           #     #",
+    "#   $     #     $     #     #",
+    "#         #           #     #",
+    "#   $     #     $     #     #",
+    "#         #           #     #",
+    "#   $     #     $     #     #",
+    "#         #           #     #",
+    "#############################"
+]
+
+# The player starts at the position (1, 1)
+player_start_position = (1, 1)
+
+# The targets are located at the following positions
+targets = [(3, 3), (5, 5), (7, 7)]
+
+# The boxes are located at the following positions
+boxes = [(2, 2), (4, 4), (6, 6), (8, 8)]
+
+# This level can be loaded and played using the Level class in the game.

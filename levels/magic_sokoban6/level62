@@ -1,0 +1,28 @@
+# Level 62 of Magic Sokoban 6
+
+# This level is designed for the Sokoban game, where the player must push boxes onto targets.
+
+# The level layout is represented as a grid of characters:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents targets
+# '@' represents the player
+# '*' represents boxes on targets
+
+# Example layout for level 62:
+# #######
+# #     #
+# #  $  #
+# #  .  #
+# #     #
+# #######
+
+#####
+#   #
+# $ #
+# . #
+#   #
+#####
+
+# The player starts at the position marked by '@' and must move the boxes ('$') onto the targets ('.') to complete the level.

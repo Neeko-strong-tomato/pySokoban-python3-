@@ -1,0 +1,29 @@
+# Level 71 for Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant. The layout is represented using specific characters:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on target
+
+# The following is an example layout for level 71. You can modify it as needed.
+
+# Level layout for level 71
+level_71 = [
+    "######",
+    "#    #",
+    "# $  #",
+    "#  @ #",
+    "#    #",
+    "######"
+]
+
+# The level can be saved in a format that the game can read.
+# You may want to include additional metadata or comments as needed.
+
+# Save the level layout to a file
+with open('level71', 'w') as level_file:
+    for line in level_71:
+        level_file.write(line + '\n')

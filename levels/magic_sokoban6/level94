@@ -1,0 +1,27 @@
+# Level 94 for Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant. 
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+# The following is a sample representation of the level layout:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents targets
+# '@' represents the player
+
+# Level layout for level 94
+# Example layout (modify as needed):
+# #######
+# #     #
+# #  $  #
+# #  .  #
+# #     #
+# #######
+
+#######
+#     #
+#  $  #
+#  .  #
+#     #
+#######

@@ -1,0 +1,27 @@
+# Level 30 for Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant. 
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+# The following characters are used:
+# '#' - Wall
+# ' ' - Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Level layout for level 30
+level_data = [
+    "######",
+    "#    #",
+    "# $  #",
+    "#  @ #",
+    "#    #",
+    "######"
+]
+
+# Save the level data to a file
+with open("level30", "w") as level_file:
+    for line in level_data:
+        level_file.write(line + "\n")

@@ -1,0 +1,29 @@
+# Level 42 of Magic Sokoban 6
+
+# This level is designed for the Sokoban game, where the player must push boxes to designated target locations.
+
+# The level layout is represented as a grid, where:
+# '#' represents walls,
+# ' ' represents empty spaces,
+# '$' represents boxes,
+# '.' represents target locations,
+# '@' represents the player.
+
+# Example layout for level 42:
+# #######
+# #     #
+# #  $  #
+# #  .  #
+# #     #
+# #######
+
+# The actual level data can be represented as follows:
+
+#####
+#   #
+# $ #
+# . #
+#   #
+#####
+
+# The player starts at the position marked by '@' and must move the box '$' onto the target '.' to complete the level.

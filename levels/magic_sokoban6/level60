@@ -1,0 +1,19 @@
+# Level 60 for Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant of the game.
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+##########
+#        #
+#  ####  #
+#  #  #  #
+#  #$ #  #
+#  #  #  #
+#  ####  #
+#        #
+##########
+
+# The player starts at the position marked with '@'
+# The boxes are represented by '$' and need to be moved to the targets marked with '.'
+# The walls are represented by '#' and cannot be passed through.
+# Spaces are represented by ' ' and are where the player and boxes can move.

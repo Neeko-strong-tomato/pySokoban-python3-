@@ -1,0 +1,15 @@
+# This is the level configuration for level 44 of the original sokoban game.
+# The layout consists of walls (#), spaces ( ), boxes ($), targets (.), and the player (@).
+# The player starts at the position marked with @, and the goal is to push all boxes onto the targets.
+
+##########
+#        #
+#  #     #
+#  #  $  #
+#  #     #
+#  #  @  #
+#        #
+#  $     #
+#        #
+#        #
+##########

@@ -1,0 +1,31 @@
+# Level 47 of Magic Sokoban 6
+
+# This level is designed for the Sokoban game, where the player must push boxes to designated target locations.
+
+# The level layout is represented as follows:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target location
+# '@' - Player
+# '*' - Box on target
+
+# Example layout for level 47:
+# #######
+# #     #
+# #  $  #
+# #     #
+# #  @  #
+# #######
+
+# The actual level layout can be adjusted as needed.
+
+#### Level Layout ####
+#### Level 47 ####
+#### Example Layout ####
+# #######
+# #     #
+# #  $  #
+# #     #
+# #  @  #
+# #######

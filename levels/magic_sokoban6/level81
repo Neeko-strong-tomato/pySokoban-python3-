@@ -1,0 +1,47 @@
+# Level 81 for Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant. 
+# The layout consists of walls, boxes, targets, and the player.
+
+# The following symbols are used:
+# '#' - Wall
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# ' ' - Empty space
+
+##########
+#        #
+#  #     #
+#  #  $  #
+#  #     #
+#  #  .  #
+#        #
+#    @   #
+##########
+
+# Level layout
+# The player starts at the position marked by '@'.
+# The goal is to move the boxes ('$') onto the targets ('.').
+
+# The level is represented as follows:
+# Each line corresponds to a row in the game grid.
+# The player must navigate through the walls ('#') to push the boxes onto the targets.
+
+# Level data
+level_data = [
+    "##########",
+    "#        #",
+    "#  #     #",
+    "#  #  $  #",
+    "#  #     #",
+    "#  #  .  #",
+    "#        #",
+    "#    @   #",
+    "##########"
+]
+
+# Save the level data to the file
+with open('level81', 'w') as level_file:
+    for line in level_data:
+        level_file.write(line + '\n')

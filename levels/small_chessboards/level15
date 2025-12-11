@@ -1,0 +1,26 @@
+#### Level 15 for Small Chessboards ####
+
+# This level is designed for the small chessboard variant of the Sokoban game.
+# The player must push boxes to the target positions while navigating through walls.
+
+# Level layout:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents target positions
+# '@' represents the player
+
+# Example layout for level 15:
+##########
+#        #
+#  $     #
+#        #
+#   @    #
+#        #
+#     $  #
+#        #
+#        #
+##########
+
+# The player starts at the position marked with '@' and must push the boxes ('$') 
+# to the target positions ('.') while avoiding walls ('#').

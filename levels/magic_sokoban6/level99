@@ -1,0 +1,24 @@
+# Level 99 for Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant. 
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+##########
+#        #
+#  ####  #
+#  #  #  #
+#  #$ #  #
+#  #  #  #
+#  ####  #
+#        #
+#   @    #
+##########
+
+# Symbols used:
+# # - Wall
+# $ - Box
+# . - Target
+# @ - Player
+#   - Space
+
+# The level is designed to challenge the player with strategic box movements to reach the targets.

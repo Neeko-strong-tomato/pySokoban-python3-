@@ -1,0 +1,25 @@
+# Level 7 Configuration for Sokoban Game
+
+# This level is designed for the Sokoban game, where the player must push boxes to designated target locations.
+
+# The level layout is represented as a grid, where:
+# '#' represents walls,
+# ' ' represents empty spaces,
+# '$' represents boxes,
+# '.' represents target locations,
+# '@' represents the player.
+
+# Level 7 Layout
+# The following is a sample layout for level 7. Adjust the layout as needed for your game design.
+
+##########
+#        #
+#  ####  #
+#  #. #  #
+#   $ #  #
+#  #     #
+#  ####  #
+#       @#
+##########
+
+# The player starts at the position marked with '@' and must push the boxes ('$') onto the targets ('.') to complete the level.

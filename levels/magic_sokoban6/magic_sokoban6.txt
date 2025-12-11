@@ -1,0 +1,44 @@
+# This file contains level definitions for the magic sokoban variant. 
+# Each level is represented by a unique identifier and its corresponding layout.
+
+# Level 1
+1
+#####
+#   #
+# $ #
+#   #
+#####
+
+# Level 2
+2
+#####
+#   #
+# $ #
+#   #
+#####
+
+# Level 3
+3
+#####
+#   #
+# $ #
+#   #
+#####
+
+# Level 4
+4
+#####
+#   #
+# $ #
+#   #
+#####
+
+# Level 5
+5
+#####
+#   #
+# $ #
+#   #
+#####
+
+# Continue defining levels as needed...

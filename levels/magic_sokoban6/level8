@@ -1,0 +1,21 @@
+# Level 8 for Magic Sokoban 6
+
+# This is a sample level layout for level 8 in the Magic Sokoban 6 variant.
+# The characters represent different elements in the game:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on target
+
+##########
+#        #
+#  #     #
+#  #  $  #
+#  #     #
+#  #  .  #
+#        #
+#   @    #
+#        #
+##########

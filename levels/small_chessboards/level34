@@ -1,0 +1,23 @@
+# This is the level configuration for small chessboard level 34 in the pySokoban game.
+
+# The level is represented as a grid where:
+# '#' represents walls,
+# ' ' represents empty spaces,
+# '$' represents boxes,
+# '.' represents targets,
+# '@' represents the player,
+# '*' represents boxes on targets.
+
+# Level 34 configuration
+level_data = [
+    "#########",
+    "#       #",
+    "#   $   #",
+    "#       #",
+    "#   .   #",
+    "#       #",
+    "#   @   #",
+    "#########"
+]
+
+# The level data can be used by the Level class to initialize the game state for this level.

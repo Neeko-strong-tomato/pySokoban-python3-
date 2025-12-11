@@ -1,0 +1,38 @@
+# Level 31 of Magic Sokoban 6
+
+# This file defines the layout of level 31 in the Magic Sokoban 6 variant.
+# The characters represent different elements in the game:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target position
+# '@' - Player
+# '*' - Box on target
+
+##########
+# Level 31
+##########
+
+##################
+# Level Layout
+##################
+# Example layout for level 31
+# Adjust the layout according to the specific level design
+# This is just a placeholder example
+
+##########
+# Level Design
+##########
+# The following is a sample layout for level 31.
+# Modify this layout as per the actual level design requirements.
+
+# Level layout (example)
+# #######
+# #     #
+# #  $  #
+# #  @  #
+# #     #
+# #######
+
+# The actual level design should be filled in here.
+# Ensure that the layout is valid for the game mechanics.

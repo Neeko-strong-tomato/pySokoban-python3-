@@ -1,0 +1,24 @@
+# This is the level configuration for level 24 of the original Sokoban game.
+# The format typically includes the layout of the level, where:
+# '#' represents walls,
+# ' ' represents empty spaces,
+# '$' represents boxes,
+# '.' represents target positions,
+# '@' represents the player.
+
+# Example layout for level 24:
+# #######
+# #     #
+# #  $  #
+# #  @  #
+# #     #
+# #######
+
+# The actual level layout can be adjusted as needed.
+
+#######
+#     #
+#  $  #
+#  @  #
+#     #
+#######

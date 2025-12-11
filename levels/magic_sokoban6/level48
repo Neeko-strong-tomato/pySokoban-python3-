@@ -1,0 +1,40 @@
+# Level 48 of Magic Sokoban 6
+
+# This level is designed for the Sokoban game, where the player must push boxes to designated target locations.
+
+# The level layout is represented as a grid of characters:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target location
+# '@' - Player's starting position
+# '*' - Box on target
+
+# Level 48 layout
+# The player must navigate through the walls and push the boxes to the targets.
+
+##########
+#        #
+#  ####  #
+#  #  #  #
+#  #$ #  #
+#  #  #  #
+#  #  #  #
+#  ####  #
+#        #
+##########
+
+# The layout can be represented as follows:
+# Each string represents a row in the level.
+level48 = [
+    "##########",
+    "#        #",
+    "#  ####  #",
+    "#  #  #  #",
+    "#  #$ #  #",
+    "#  #  #  #",
+    "#  #  #  #",
+    "#  ####  #",
+    "#        #",
+    "##########"
+]

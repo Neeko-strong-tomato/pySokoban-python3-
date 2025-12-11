@@ -1,0 +1,23 @@
+# This is the level configuration for level 37 of the original sokoban game.
+# The level layout is represented using characters:
+# '#' - wall
+# ' ' - empty space
+# '$' - box
+# '.' - target
+# '@' - player
+# '*' - box on target
+
+# Example level layout for level 37
+level_data = [
+    "######",
+    "#    #",
+    "# $  #",
+    "#  @ #",
+    "#    #",
+    "######"
+]
+
+# Save the level data to the file
+with open('level37', 'w') as level_file:
+    for line in level_data:
+        level_file.write(line + '\n')

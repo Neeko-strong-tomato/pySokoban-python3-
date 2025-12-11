@@ -1,0 +1,31 @@
+# Level 49 for Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant of the game.
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+# Level layout:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents target positions
+# '@' represents the player
+# '*' represents boxes on target positions
+
+# Example layout for level 49:
+# The actual layout can be modified as needed for gameplay.
+
+# Level 49 layout
+level_49 = [
+    "#######################",
+    "#     #         #     #",
+    "#  $  #  @      #  $  #",
+    "#     #         #     #",
+    "#######################",
+    "#         .         #",
+    "#  $  #         #  $  #",
+    "#     #         #     #",
+    "#######################",
+]
+
+# The level can be saved in a format that the Level class can read.
+# This is a simple representation; actual implementation may vary based on the Level class design.

@@ -1,0 +1,23 @@
+# Level 21 of Magic Sokoban 6
+
+# This level is designed for the Sokoban game, where the player must push boxes to designated target locations.
+
+# The layout of the level is represented using the following characters:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target location
+# '@' - Player
+# '*' - Box on target
+
+# Level layout for level 21
+level_21 = [
+    "######",
+    "#    #",
+    "# $  #",
+    "#  @ #",
+    "#    #",
+    "######"
+]
+
+# The level can be loaded and used in the game environment as needed.

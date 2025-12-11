@@ -1,0 +1,43 @@
+##########
+# Level 48
+##########
+
+##########
+# Level Layout
+##########
+# The following is a representation of the level layout.
+# Each character represents a different element in the game:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on target
+
+##########
+# Example Layout
+##########
+# #######
+# #     #
+# #  $  #
+# #     #
+# #  @  #
+# #######
+# 
+
+##########
+# Level Data
+##########
+# The level data can be represented in a format that the game can read.
+# For example, a simple string representation could be used.
+
+level_data = [
+    "#######",
+    "#     #",
+    "#  $  #",
+    "#     #",
+    "#  @  #",
+    "#######"
+]
+
+# The level data can be saved in a way that the Level class can parse it.

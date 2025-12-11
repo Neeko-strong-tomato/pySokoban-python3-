@@ -1,0 +1,26 @@
+# This is the level configuration for level 38 of the original set in the Sokoban game.
+
+# The level layout is represented as a string, where:
+# '#' represents walls,
+# ' ' represents empty spaces,
+# '$' represents boxes,
+# '.' represents targets,
+# '@' represents the player,
+# '*' represents boxes on targets.
+
+# Example layout for level 38:
+# #######
+# #     #
+# #  $  #
+# #  @  #
+# #     #
+# #######
+
+# The actual level layout can be defined below.
+
+#######
+#     #
+#  $  #
+#  @  #
+#     #
+#######

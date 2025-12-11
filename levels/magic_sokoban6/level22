@@ -1,0 +1,31 @@
+# This is a level file for the magic sokoban variant, level 22.
+# The contents of this file should define the layout of the level.
+# The format typically includes walls, spaces, boxes, targets, and the player position.
+
+# Example layout:
+# #######
+# #     #
+# #  $  #
+# #  @  #
+# #     #
+# #######
+
+# The symbols used in the level layout:
+# '#' - Wall
+# ' ' - Space
+# '$' - Box
+# '@' - Player
+# '.' - Target
+# '*' - Box on Target
+
+# Level 22 layout
+level_22_layout = [
+    "#######",
+    "#     #",
+    "#  $  #",
+    "#  @  #",
+    "#     #",
+    "#######"
+]
+
+# The level can be loaded and parsed by the Level class in the game.

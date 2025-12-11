@@ -1,0 +1,22 @@
+#### Level 29 for Small Chessboards ####
+
+# This level is designed for the small chessboard variant of the Sokoban game.
+# The player must push boxes to the target locations to complete the level.
+
+# Level layout:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on target
+
+# Example layout for level 29:
+##########
+#        #
+#  $     #
+#        #
+#    @   #
+#        #
+#     .  #
+##########

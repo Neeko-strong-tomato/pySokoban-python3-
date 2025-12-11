@@ -1,0 +1,28 @@
+# Level 3 of Magic Sokoban 6
+
+# This is a sample level layout for the Magic Sokoban 6 game.
+# The characters represent the following:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target position
+# '@' - Player
+# '*' - Box on target
+
+##########
+#        #
+#  @     #
+#        #
+#   $    #
+#        #
+#        #
+#   .    #
+#        #
+#        #
+#        #
+#        #
+#        #
+#        #
+#        #
+#        #
+##########

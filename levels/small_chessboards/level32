@@ -1,0 +1,24 @@
+# Level 32 for Small Chessboards
+
+# This level is designed for the small chessboards variant of the Sokoban game.
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+# The following symbols are used:
+# '#' - Wall
+# ' ' - Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Level layout for level 32
+level_data = [
+    "######",
+    "#    #",
+    "# $  #",
+    "#  @ #",
+    "#    #",
+    "######"
+]
+
+# The level data can be processed by the Level class to initialize the game state.

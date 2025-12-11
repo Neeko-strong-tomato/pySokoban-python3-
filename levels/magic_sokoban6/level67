@@ -1,0 +1,36 @@
+# Level 67 of Magic Sokoban 6
+
+# This level is designed for the Sokoban game, where the player must push boxes to designated target locations.
+
+# The level layout is represented as a grid of characters:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents target locations
+# '@' represents the player
+
+# Example layout for level 67:
+# #######
+# #     #
+# #  $  #
+# #     #
+# #  @  #
+# #######
+
+# The actual level layout can be adjusted as needed.
+
+#### Level 67 Layout ####
+#### Replace with actual level design as needed ####
+level_data = [
+    "#######",
+    "#     #",
+    "#  $  #",
+    "#     #",
+    "#  @  #",
+    "#######"
+]
+
+# Save the level data to the file
+with open('level67', 'w') as level_file:
+    for line in level_data:
+        level_file.write(line + '\n')

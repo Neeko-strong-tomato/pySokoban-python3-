@@ -1,0 +1,23 @@
+# Level 6 of the original sokoban game
+
+# This level is designed for the sokoban game and represents the layout of the level.
+# The characters used in this level are as follows:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target position
+# '@' - Player
+# '*' - Box on target
+
+#### Level Layout ####
+#### Adjust the layout as needed for your specific level design ####
+
+#### Example Level Layout ####
+###########
+#         #
+#         #
+# . #  $  #
+#   #     #
+#   #  @  #
+#         #
+###########

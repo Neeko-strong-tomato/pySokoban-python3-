@@ -1,0 +1,23 @@
+#### Level 16 ####
+# This is a small chessboard level designed for the Sokoban game.
+# The player must push boxes onto targets to complete the level.
+
+# Level layout:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents targets
+# '@' represents the player
+# '*' represents boxes on targets
+
+##########
+#        #
+#   $    #
+#        #
+#   @    #
+#        #
+#    $   #
+#        #
+#        #
+#        #
+##########

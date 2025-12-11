@@ -1,0 +1,24 @@
+# Level 19 for Small Chessboards
+
+# This level is designed for the small chessboards variant of the Sokoban game.
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+# The symbols used in this level are:
+# '#' - Wall
+# ' ' - Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Level layout for level 19
+level_19 = [
+    "######",
+    "#    #",
+    "# $  #",
+    "#  @ #",
+    "#    #",
+    "######"
+]
+
+# The level can be loaded and parsed by the Level class in the game.

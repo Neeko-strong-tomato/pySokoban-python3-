@@ -1,0 +1,24 @@
+# Level 26 for Small Chessboards
+
+# This level is designed for the small chessboards variant of the Sokoban game.
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+# The following symbols are used:
+# '#' - Wall
+# ' ' - Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Level layout for level 26
+level_data = [
+    "######",
+    "#    #",
+    "# $  #",
+    "#  @ #",
+    "#    #",
+    "######"
+]
+
+# The level data can be parsed and used by the Level class in the game.

@@ -1,0 +1,29 @@
+# Level 18 of Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant of the game.
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+# The following symbols are used in the level design:
+# '#' - Wall
+# ' ' - Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Level layout for level 18
+level_18 = [
+    "#######################",
+    "#                     #",
+    "#     $       .      #",
+    "#                     #",
+    "#         @           #",
+    "#                     #",
+    "#######################"
+]
+
+# Function to get the level layout
+def get_level_18():
+    return level_18
+
+# This file is intentionally left blank.

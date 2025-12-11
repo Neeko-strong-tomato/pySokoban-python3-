@@ -1,0 +1,19 @@
+#### Level 9 ####
+# This is a sample Sokoban level layout.
+# The characters represent:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on target
+
+##########
+#        #
+#  ####  #
+#  #  #  #
+#  #$ #  #
+#  #  #  #
+#  ####  #
+#        #
+##########

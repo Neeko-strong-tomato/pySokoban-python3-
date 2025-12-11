@@ -1,0 +1,42 @@
+# Level 33 of Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant of the game.
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+# The following characters are used:
+# '#' - Wall
+# ' ' - Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Level layout for level 33
+level_33 = [
+    "#############################",
+    "#         #           #     #",
+    "#         #           #     #",
+    "#         #           #     #",
+    "#         #           #     #",
+    "#         #           #     #",
+    "#         #           #     #",
+    "#         #           #     #",
+    "#         #           #     #",
+    "#         #           #     #",
+    "#         #           #     #",
+    "#         #           #     #",
+    "#         #           #     #",
+    "#         #           #     #",
+    "#############################"
+]
+
+# The player starts at a specific position, which can be defined here.
+player_start_position = (1, 1)
+
+# The boxes are placed at specific positions, which can be defined here.
+boxes_start_positions = [(2, 2), (3, 3)]
+
+# The targets are placed at specific positions, which can be defined here.
+targets_positions = [(4, 4), (5, 5)]
+
+# This level can be loaded and used in the game environment as needed.

@@ -1,0 +1,29 @@
+# Level 28 for Small Chessboards
+
+# This level is designed for the small chessboard variant of the Sokoban game.
+# The player must push boxes onto targets to complete the level.
+
+# Level layout:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents targets
+# '@' represents the player
+# '*' represents a box on a target
+
+# Example layout for level 28:
+# #######
+# #     #
+# #  $  #
+# #  @  #
+# #     #
+# #######
+
+#####
+#   #
+# $ #
+# @ #
+#   #
+#####
+
+# The player starts at the position marked with '@' and must push the box '$' onto the target '.' to complete the level.

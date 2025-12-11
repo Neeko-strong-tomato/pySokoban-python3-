@@ -1,0 +1,25 @@
+# This is the level configuration for small chessboard level 12 in the pySokoban game.
+
+# The level is represented as a grid where:
+# '#' represents walls,
+# ' ' represents empty spaces,
+# '$' represents boxes,
+# '.' represents target positions,
+# '@' represents the player.
+
+# Example level layout:
+# #######
+# #     #
+# #  $  #
+# #  .  #
+# #     #
+# #######
+
+# The following is a sample layout for level 12. You can modify it as needed.
+
+#######
+#     #
+#  $  #
+#  .  #
+#     #
+#######

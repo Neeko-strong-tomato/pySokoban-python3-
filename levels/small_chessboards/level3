@@ -1,0 +1,26 @@
+# Level 3 of Small Chessboards
+
+# This level is designed for the small chessboard variant of the Sokoban game.
+# The player must push boxes to the target positions to complete the level.
+
+# Level layout:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents target positions
+# '@' represents the player
+
+# Example layout for level 3:
+# #######
+# #     #
+# #  $  #
+# #  .  #
+# #     #
+# #######
+
+#######
+#     #
+#  $  #
+#  .  #
+#     #
+#######

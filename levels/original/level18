@@ -1,0 +1,26 @@
+# This is the level configuration for level 18 in the original set of levels for the Sokoban game.
+
+# The level is represented as a grid of characters where:
+# '#' represents walls,
+# ' ' represents empty spaces,
+# '$' represents boxes,
+# '.' represents target positions,
+# '@' represents the player,
+# '*' represents boxes on target positions.
+
+# Example level layout for level 18:
+# #######
+# #     #
+# #  $  #
+# #  @  #
+# #     #
+# #######
+
+# The actual level layout can be modified as needed.
+
+#####
+#     #
+#  $  #
+#  @  #
+#     #
+#####

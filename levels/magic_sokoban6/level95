@@ -1,0 +1,36 @@
+# Level 95 for Magic Sokoban 6
+
+# This level is designed for the Magic Sokoban variant of the game.
+# The layout consists of walls, spaces, boxes, targets, and the player.
+
+# The following symbols are used:
+# '#' - Wall
+# ' ' - Space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on Target
+
+# Level layout for level 95
+level_95 = [
+    "#############################",
+    "#         #           #     #",
+    "#   $     #     $     #     #",
+    "#         #           #     #",
+    "#   $     #     $     #     #",
+    "#         #           #     #",
+    "#   $     #     $     #     #",
+    "#         #           #     #",
+    "#############################",
+]
+
+# The player starts at the position (1, 1)
+player_start_position = (1, 1)
+
+# The targets are located at the following positions
+targets = [(2, 2), (4, 2), (6, 2)]
+
+# The boxes are located at the following positions
+boxes = [(3, 2), (5, 2), (7, 2)]
+
+# This level can be loaded and played in the game environment.

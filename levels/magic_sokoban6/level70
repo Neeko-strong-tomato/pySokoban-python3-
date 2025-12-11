@@ -1,0 +1,20 @@
+# Level 70 of Magic Sokoban 6
+
+# This is a sample level layout for level 70 in the Magic Sokoban 6 variant.
+# The characters represent different elements in the game:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target position
+# '@' - Player
+# '*' - Box on target
+
+##########
+#        #
+#  #     #
+#  #  $  #
+#  #     #
+#  #  .  #
+#        #
+#   @    #
+##########

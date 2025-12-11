@@ -1,0 +1,22 @@
+#### Level 27 ####
+
+# This level is designed for small chessboards.
+# The player must navigate the boxes to the targets.
+
+# Level layout:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents targets
+# '@' represents the player
+
+##########
+#        #
+#  $     #
+#        #
+#    @   #
+#        #
+#     $  #
+#        #
+#        #
+##########

@@ -1,0 +1,28 @@
+# Level 21 for Small Chessboards
+
+# This level is designed for the small chessboards variant of the Sokoban game.
+# The player must push boxes to the target positions to complete the level.
+
+# Level layout:
+# '#' represents walls
+# ' ' represents empty spaces
+# '$' represents boxes
+# '.' represents target positions
+# '@' represents the player
+
+# Example level layout for level 21:
+# #######
+# #     #
+# #  $  #
+# #     #
+# #  .  #
+# #     #
+# #######
+
+#######
+#     #
+#  $  #
+#     #
+#  .  #
+#     #
+#######

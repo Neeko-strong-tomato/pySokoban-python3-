@@ -1,0 +1,33 @@
+# Level 73 of Magic Sokoban 6
+
+# This level is designed for the Sokoban game, where the player must push boxes onto targets.
+
+# The layout of the level is represented as follows:
+# '#' - Wall
+# ' ' - Empty space
+# '$' - Box
+# '.' - Target
+# '@' - Player
+# '*' - Box on target
+
+# Example level layout for level 73:
+# #######
+# #     #
+# #  $  #
+# #     #
+# #  @  #
+# #######
+
+# The actual level data can be represented as a string or list of strings.
+# Here is a simple representation of level 73:
+
+level_data = [
+    "#######",
+    "#     #",
+    "#  $  #",
+    "#     #",
+    "#  @  #",
+    "#######"
+]
+
+# This level can be loaded and parsed by the Level class in the game.
